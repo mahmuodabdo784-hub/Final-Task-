@@ -1,0 +1,17 @@
+// ده شغل الجافا سكربت بتاعي
+function showAlert(){
+    alert("اهلا بيك في بحث التجارة الالكترونية");
+    document.getElementById("msg").innerHTML = "نورت البحث بتاعي .. بالتوفيق";
+}
+
+function changeColor(){
+    document.body.style.backgroundColor = "#ffe6f0";
+}
+
+function hideAdv(){
+    document.getElementById("adv").style.display = "none";
+}
+
+function showAdv(){
+    document.getElementById("adv").style.display = "block";
+}
